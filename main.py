@@ -12,7 +12,7 @@ def main():
     # config = PropertiesReader(config_path)
     # 以下为相对路径，建议以后常用此方式，需引用  from pathlib import Path
     #config_path = Path(__file__).parent.parent / 'config' / 'setting.properties'
-    
+
     # ######################以下为源旧代码######################
     config_path = Route.get_config_path()
     print("配置文件路径", config_path)
